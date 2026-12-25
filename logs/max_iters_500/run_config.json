@@ -1,0 +1,25 @@
+{
+  "exp_name": "max_iters_500",
+  "num_envs": 4096,
+  "max_iters": 500,
+  "seed": 1,
+  "save_interval": 50,
+  "device": "cuda:0",
+  "gpu": "Tesla T4",
+  "learning_rate": 0.001,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 0.3
+  },
+  "reward_key": null,
+  "reward_value": null,
+  "versions": {
+    "playground": "0.1.0",
+    "torch": "2.16.0",
+    "jax": "0.6.2",
+    "mujoco": "3.5.0",
+    "rsl-rl-lib": "3.3.0"
+  }
+}

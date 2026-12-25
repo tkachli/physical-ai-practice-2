@@ -1,0 +1,7 @@
+{
+  "checkpoint": "model_700.pt",
+  "checkpoint_iteration": 700,
+  "previous_elapsed_seconds": 3177.0,
+  "elapsed_note": "Approximate elapsed seconds at iteration 700 from train_console.log before Colab session preemption (~53m29s at iter 707).",
+  "note": "Resumed from backed-up model_700.pt after Colab free-tier session ended; environment reset on resume; unchanged reward scales."
+}

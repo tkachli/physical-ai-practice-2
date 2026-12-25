@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 4709.808991909027,
+  "elapsed_this_run_seconds": 2579.808991909027,
+  "previous_elapsed_seconds": 2130.0,
+  "resume_checkpoint": "/content/drive/MyDrive/physical_ai_practice_2/logs/box_target_strong/model_450.pt",
+  "guards": {
+    "skipped_updates": 0,
+    "std_clamps": 0,
+    "consecutive_bad_updates": 0
+  }
+}

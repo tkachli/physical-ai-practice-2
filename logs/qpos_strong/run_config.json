@@ -1,0 +1,28 @@
+{
+  "exp_name": "qpos_strong",
+  "num_envs": 4096,
+  "max_iters": 1001,
+  "seed": 1,
+  "save_interval": 50,
+  "device": "cuda:0",
+  "gpu": "Tesla T4",
+  "learning_rate": 0.001,
+  "reward_scales": {
+    "box_target": 8.0,
+    "gripper_box": 4.0,
+    "no_floor_collision": 0.25,
+    "robot_target_qpos": 30.0
+  },
+  "reward_key": "robot_target_qpos",
+  "reward_value": 30.0,
+  "versions": {
+    "playground": "0.1.0",
+    "torch": "2.14.1+cu130",
+    "jax": "0.6.2",
+    "mujoco": "3.5.0",
+    "rsl-rl-lib": "3.3.0"
+  },
+  "numerical_guard": "skip non-finite gradients; clamp scalar std only below 1e-4",
+  "resume_checkpoint": "/content/physical_ai_practice_2/logs/qpos_strong/model_800.pt",
+  "previous_elapsed_seconds": 3254.0
+}

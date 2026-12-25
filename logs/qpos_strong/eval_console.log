@@ -1,0 +1,124 @@
+Device -- cuda:0
+Key device -- {CudaDevice(id=0)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 policy :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor MLP: MLP(
+  (0): Linear(in_features=66, out_features=512, bias=True)
+  (1): ELU(alpha=1.0)
+  (2): Linear(in_features=512, out_features=256, bias=True)
+  (3): ELU(alpha=1.0)
+  (4): Linear(in_features=256, out_features=128, bias=True)
+  (5): ELU(alpha=1.0)
+  (6): Linear(in_features=128, out_features=8, bias=True)
+)
+Critic MLP: MLP(
+  (0): Linear(in_features=66, out_features=512, bias=True)
+  (1): ELU(alpha=1.0)
+  (2): Linear(in_features=512, out_features=256, bias=True)
+  (3): ELU(alpha=1.0)
+  (4): Linear(in_features=256, out_features=128, bias=True)
+  (5): ELU(alpha=1.0)
+  (6): Linear(in_features=128, out_features=1, bias=True)
+)
+Could not find git repository in /usr/local/lib/python3.13/dist-packages/rsl_rl/__init__.py. Skipping.
+/usr/local/lib/python3.13/dist-packages/jax/_src/interpreters/xla.py:119: RuntimeWarning: overflow encountered in cast
+  return np.asarray(x, dtypes.canonicalize_dtype(x.dtype))
+Эпизод 1/10: success=False, grasp=False, ошибка=0.2283 м
+
+  0%|          | 0/76 [00:00<?, ?it/s]
+  1%|▏         | 1/76 [00:01<02:23,  1.91s/it]
+  3%|▎         | 2/76 [00:02<01:34,  1.28s/it]
+  4%|▍         | 3/76 [00:03<01:24,  1.16s/it]
+  5%|▌         | 4/76 [00:04<01:19,  1.10s/it]
+  7%|▋         | 5/76 [00:05<01:11,  1.01s/it]
+  8%|▊         | 6/76 [00:06<01:00,  1.15it/s]
+  9%|▉         | 7/76 [00:06<00:54,  1.28it/s]
+ 11%|█         | 8/76 [00:07<00:49,  1.37it/s]
+ 12%|█▏        | 9/76 [00:08<00:45,  1.47it/s]
+ 13%|█▎        | 10/76 [00:08<00:43,  1.51it/s]
+ 14%|█▍        | 11/76 [00:09<00:41,  1.56it/s]
+ 16%|█▌        | 12/76 [00:09<00:40,  1.58it/s]
+ 17%|█▋        | 13/76 [00:10<00:39,  1.61it/s]
+ 18%|█▊        | 14/76 [00:11<00:38,  1.62it/s]
+ 20%|█▉        | 15/76 [00:11<00:37,  1.64it/s]
+ 21%|██        | 16/76 [00:12<00:36,  1.66it/s]
+ 22%|██▏       | 17/76 [00:12<00:35,  1.65it/s]
+ 24%|██▎       | 18/76 [00:13<00:34,  1.68it/s]
+ 25%|██▌       | 19/76 [00:14<00:33,  1.68it/s]
+ 26%|██▋       | 20/76 [00:14<00:33,  1.69it/s]
+ 28%|██▊       | 21/76 [00:15<00:32,  1.67it/s]
+ 29%|██▉       | 22/76 [00:16<00:35,  1.52it/s]
+ 30%|███       | 23/76 [00:17<00:40,  1.31it/s]
+ 32%|███▏      | 24/76 [00:18<00:44,  1.18it/s]
+ 33%|███▎      | 25/76 [00:18<00:44,  1.14it/s]
+ 34%|███▍      | 26/76 [00:19<00:39,  1.26it/s]
+ 36%|███▌      | 27/76 [00:20<00:36,  1.35it/s]
+ 37%|███▋      | 28/76 [00:20<00:33,  1.43it/s]
+ 38%|███▊      | 29/76 [00:21<00:31,  1.49it/s]
+ 39%|███▉      | 30/76 [00:22<00:29,  1.55it/s]
+ 41%|████      | 31/76 [00:22<00:28,  1.58it/s]
+ 42%|████▏     | 32/76 [00:23<00:27,  1.62it/s]
+ 43%|████▎     | 33/76 [00:23<00:26,  1.62it/s]
+ 45%|████▍     | 34/76 [00:24<00:25,  1.63it/s]
+ 46%|████▌     | 35/76 [00:25<00:24,  1.66it/s]
+ 47%|████▋     | 36/76 [00:25<00:24,  1.66it/s]
+ 49%|████▊     | 37/76 [00:26<00:23,  1.67it/s]
+ 50%|█████     | 38/76 [00:26<00:22,  1.66it/s]
+ 51%|█████▏    | 39/76 [00:27<00:22,  1.66it/s]
+ 53%|█████▎    | 40/76 [00:27<00:21,  1.68it/s]
+ 54%|█████▍    | 41/76 [00:28<00:20,  1.68it/s]
+ 55%|█████▌    | 42/76 [00:29<00:21,  1.57it/s]
+ 57%|█████▋    | 43/76 [00:30<00:24,  1.35it/s]
+ 58%|█████▊    | 44/76 [00:31<00:26,  1.20it/s]
+ 59%|█████▉    | 45/76 [00:32<00:26,  1.16it/s]
+ 61%|██████    | 46/76 [00:32<00:23,  1.27it/s]
+ 62%|██████▏   | 47/76 [00:33<00:21,  1.37it/s]
+ 63%|██████▎   | 48/76 [00:34<00:19,  1.44it/s]
+ 64%|██████▍   | 49/76 [00:34<00:18,  1.49it/s]
+ 66%|██████▌   | 50/76 [00:35<00:16,  1.53it/s]
+ 67%|██████▋   | 51/76 [00:35<00:15,  1.57it/s]
+ 68%|██████▊   | 52/76 [00:36<00:15,  1.60it/s]
+ 70%|██████▉   | 53/76 [00:37<00:14,  1.61it/s]
+ 71%|███████   | 54/76 [00:37<00:13,  1.63it/s]
+ 72%|███████▏  | 55/76 [00:38<00:12,  1.63it/s]
+ 74%|███████▎  | 56/76 [00:38<00:12,  1.63it/s]
+ 75%|███████▌  | 57/76 [00:39<00:11,  1.62it/s]
+ 76%|███████▋  | 58/76 [00:40<00:11,  1.57it/s]
+ 78%|███████▊  | 59/76 [00:40<00:10,  1.58it/s]
+ 79%|███████▉  | 60/76 [00:41<00:10,  1.59it/s]
+ 80%|████████  | 61/76 [00:42<00:09,  1.61it/s]
+ 82%|████████▏ | 62/76 [00:42<00:09,  1.46it/s]
+ 83%|████████▎ | 63/76 [00:43<00:10,  1.30it/s]
+ 84%|████████▍ | 64/76 [00:44<00:10,  1.18it/s]
+ 86%|████████▌ | 65/76 [00:45<00:09,  1.14it/s]
+ 87%|████████▋ | 66/76 [00:46<00:07,  1.26it/s]
+ 88%|████████▊ | 67/76 [00:47<00:06,  1.36it/s]
+ 89%|████████▉ | 68/76 [00:47<00:05,  1.43it/s]
+ 91%|█████████ | 69/76 [00:48<00:04,  1.50it/s]
+ 92%|█████████▏| 70/76 [00:48<00:03,  1.52it/s]
+ 93%|█████████▎| 71/76 [00:49<00:03,  1.55it/s]
+ 95%|█████████▍| 72/76 [00:50<00:02,  1.56it/s]
+ 96%|█████████▌| 73/76 [00:50<00:01,  1.57it/s]
+ 97%|█████████▋| 74/76 [00:51<00:01,  1.60it/s]
+ 99%|█████████▊| 75/76 [00:52<00:00,  1.60it/s]
+100%|██████████| 76/76 [00:52<00:00,  1.62it/s]
+100%|██████████| 76/76 [00:52<00:00,  1.44it/s]
+WARNING:imageio_ffmpeg:IMAGEIO FFMPEG_WRITER WARNING: input image is not divisible by macro_block_size=16, resizing from (480, 360) to (480, 368) to ensure video compatibility with most codecs and players. To prevent resizing, make your input image divisible by the macro_block_size or set the macro_block_size to 1 (risking incompatibility).
+/usr/lib/python3.13/subprocess.py:1922: RuntimeWarning: os.fork() was called. os.fork() is incompatible with multithreaded code, and JAX is multithreaded, so this will likely lead to a deadlock.
+  self.pid = _fork_exec(
+Эпизод 2/10: success=False, grasp=False, ошибка=0.3869 м
+Эпизод 3/10: success=False, grasp=False, ошибка=0.4247 м
+Эпизод 4/10: success=False, grasp=False, ошибка=0.3733 м
+Эпизод 5/10: success=False, grasp=False, ошибка=0.3969 м
+Эпизод 6/10: success=False, grasp=False, ошибка=0.2983 м
+Эпизод 7/10: success=False, grasp=False, ошибка=0.3633 м
+Эпизод 8/10: success=False, grasp=False, ошибка=0.4356 м
+Эпизод 9/10: success=False, grasp=False, ошибка=0.3887 м
+Эпизод 10/10: success=False, grasp=False, ошибка=0.3836 м
+Success rate: 0/10

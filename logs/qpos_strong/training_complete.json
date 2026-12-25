@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 4125.416412353516,
+  "elapsed_this_run_seconds": 871.4164123535156,
+  "previous_elapsed_seconds": 3254.0,
+  "resume_checkpoint": "/content/physical_ai_practice_2/logs/qpos_strong/model_800.pt",
+  "guards": {
+    "skipped_updates": 0,
+    "std_clamps": 0,
+    "consecutive_bad_updates": 0
+  }
+}

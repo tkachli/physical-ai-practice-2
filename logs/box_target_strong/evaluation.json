@@ -1,0 +1,11 @@
+{
+  "episodes": 10,
+  "successes": 10,
+  "grasps": 10,
+  "inference_mean_reward": 1517.0365742266179,
+  "mean_final_error_m": 0.010648249972243501,
+  "success_threshold_m": 0.05,
+  "grasp_threshold_m": 0.2,
+  "seed": 42,
+  "checkpoint": "model_1000.pt"
+}

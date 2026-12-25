@@ -1,0 +1,39 @@
+{
+  "experiments": {
+    "baseline": {
+      "num_envs": 4096,
+      "max_iters": 1001
+    },
+    "max_iters_500": {
+      "num_envs": 4096,
+      "max_iters": 500
+    },
+    "box_target_strong": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "reward_key": "box_target",
+      "reward_value": 40.0
+    },
+    "qpos_strong": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "reward_key": "robot_target_qpos",
+      "reward_value": 30.0
+    },
+    "no_floor_collision_x10": {
+      "num_envs": 4096,
+      "max_iters": 1001,
+      "reward_key": "no_floor_collision",
+      "reward_value": 2.5
+    }
+  },
+  "training_seed": 1,
+  "evaluation_seed": 42,
+  "hypothesis": {
+    "parameter": "env_cfg.reward_config.scales.no_floor_collision",
+    "change": "0.25 → 2.5",
+    "mean_reward": "рост",
+    "SR": "близко к baseline: |Δk| ≤ 1 (из 10)",
+    "reason": "Усиление вспомогательной компоненты увеличивает её вклад в награду, но не обязательно улучшает перенос куба."
+  }
+}

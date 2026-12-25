@@ -1,0 +1,11 @@
+{
+  "elapsed_seconds": 4621.121740818024,
+  "elapsed_this_run_seconds": 1444.1217408180237,
+  "previous_elapsed_seconds": 3177.0,
+  "resume_checkpoint": "/content/physical_ai_practice_2/logs/no_floor_collision_x10/model_700.pt",
+  "guards": {
+    "skipped_updates": 0,
+    "std_clamps": 0,
+    "consecutive_bad_updates": 0
+  }
+}

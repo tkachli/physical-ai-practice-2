@@ -1,0 +1,8 @@
+{
+  "checkpoint": "model_450.pt",
+  "checkpoint_iteration": 450,
+  "previous_elapsed_seconds": 2130.0,
+  "backup": "/content/drive/MyDrive/physical_ai_practice_2/interrupted/box_target_strong_before_resume_1798128866449790454",
+  "elapsed_note": "prior duration from last console Time elapsed (approximate); includes interrupted attempt",
+  "note": "Training resumed from checkpoint with original model and optimizer; environment reset on resume; unchanged reward scales. Invalid gradient updates skipped; std lower bound applied only when needed."
+}

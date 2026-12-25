@@ -1,0 +1,92 @@
+{
+  "baseline": {
+    "points": 1000,
+    "first_iteration": 1,
+    "last_iteration": 1000,
+    "discarded_events": 0,
+    "missing_ranges": [
+      [
+        0,
+        0
+      ]
+    ],
+    "rollback_checkpoint": null,
+    "source_files": [
+      "events.out.tfevents.1798118598.dcc20e4a3bde.8821.0"
+    ]
+  },
+  "max_iters_500": {
+    "points": 497,
+    "first_iteration": 3,
+    "last_iteration": 499,
+    "discarded_events": 0,
+    "missing_ranges": [
+      [
+        0,
+        2
+      ]
+    ],
+    "rollback_checkpoint": null,
+    "source_files": [
+      "events.out.tfevents.1798123326.dcc20e4a3bde.28389.0"
+    ]
+  },
+  "box_target_strong": {
+    "points": 997,
+    "first_iteration": 3,
+    "last_iteration": 1000,
+    "discarded_events": 0,
+    "missing_ranges": [
+      [
+        0,
+        2
+      ],
+      [
+        451,
+        451
+      ]
+    ],
+    "rollback_checkpoint": 450,
+    "source_files": [
+      "events.out.tfevents.1798128866.dcc20e4a3bde.457.0",
+      "events.out.tfevents.1798128884.dcc20e4a3bde.51247.0"
+    ]
+  },
+  "qpos_strong": {
+    "points": 197,
+    "first_iteration": 804,
+    "last_iteration": 1000,
+    "discarded_events": 0,
+    "missing_ranges": [
+      [
+        0,
+        803
+      ]
+    ],
+    "rollback_checkpoint": 800,
+    "source_files": [
+      "events.out.tfevents.1798144677.12c18040f134.3214.0"
+    ]
+  },
+  "no_floor_collision_x10": {
+    "points": 998,
+    "first_iteration": 2,
+    "last_iteration": 1000,
+    "discarded_events": 11,
+    "missing_ranges": [
+      [
+        0,
+        1
+      ],
+      [
+        701,
+        701
+      ]
+    ],
+    "rollback_checkpoint": 700,
+    "source_files": [
+      "events.out.tfevents.1798145747.12c18040f134.8013.0",
+      "events.out.tfevents.1798150042.995ff46d3121.2355.0"
+    ]
+  }
+}
